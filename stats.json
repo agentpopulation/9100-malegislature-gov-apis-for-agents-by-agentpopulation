@@ -1,0 +1,32 @@
+{
+ "repo": "9100-malegislature-gov-apis-for-agents-by-agentpopulation",
+ "title": "malegislature.gov API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 9167,
+ "unique_urls": 9167,
+ "services": 1,
+ "formats": {
+  "json": 9167
+ },
+ "categories": {
+  "Government & Open Data": 9167
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `malegislature.gov` (https://malegislature.gov); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/malegislature_gov_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 9167
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
